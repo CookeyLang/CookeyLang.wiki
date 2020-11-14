@@ -2,38 +2,39 @@
 This has been the tutorial we have all been waiting on. The creators of CookeyLang *finally* creating a tutorial about it! Unsurprisingly, this tutorial was built and compiled in CookeyLang. This tutorial is adapted from [this post](https://repl.it/talk/learn/CookeyLang-Tutorial/79182)
 
 # Table of Contents
-- Introduction
-  - About CookeyLang
-  - Get Started
-    - Usage on repl.it
-  - CookeyLang versioning
-    - Why did we start on 2?
-- Basic Syntax
-  - comments
-    - motivation of `%`
-  - if statements
-    - motivation of `el`
-  - type casting
-    - future of type casting
-- Variables
-  - Dynamic variables
-    - Assignment
-  - Constant variables
-  - Types
-    - Special Cast
-- Functions
-  - Builtin Functions
-  - Creating Functions
-    - Motivation of `ret`
-- Logic
-  - Conditionals
-    - Motivation of `or` and `and`
-  - If statements
-  - Loops
-- More
-  - CamelCase or snake_case?
-  - `main.clf` vs `index.clf`
-  - How to contribute
+- [Introduction](#introduction)
+  - [About CookeyLang](#about-cookeylang)
+  - [Get Started](#get-started)
+    - [Usage on repl.it](#usage-on-replit)
+  - [CookeyLang versioning](#cookeylang-versioning)
+    - [Why did we start on 2?](#why-did-we-start-at-2)
+- [Basic Syntax](#basic-syntax)
+  - [comments](#comments)
+    - [motivation of `%`](#motivation-for-)
+  - [if statements](#if-statements)
+    - [motivation of `el`](#motivation-of-el)
+  - [type casting](#typecasting)
+    - [future of type casting](#future-of-typecasting)
+- [Variables](#variables)
+  - [Dynamic variables](#dynamic-variables)
+    - [Assignment](#assignment)
+  - [Constant variables](#constants)
+  - [Types](#types)
+    - [Special Cast](#special-cast)
+- [Functions](#functions)
+  - [Builtin Functions](#builtin-functions)
+  - [Creating Functions](#creating-functions)
+    - [Motivation of `ret`](#motivation-for-ret)
+- [Logic](#logic)
+  - [Conditionals](#conditionals)
+    - [Motivation of `or` and `and`](#motivation-of-or-and-and)
+  - [If statements](#if-statements-1)
+  - [Loops](#loops)
+- [More](#more)
+  - [CamelCase or snake_case?](#camelcase-or-snake_case)
+  - [`main.clf` vs `index.clf`](#mainclf-vs-indexclf)
+  - [How to contribute](#how-to-contribute)
+- [Conclusion](#conclusion)
 
 ***
 # Introduction
